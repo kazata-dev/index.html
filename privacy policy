@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Receiptly</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #1E293B;
+            background-color: #F8F9FA;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        .container {
+            background: #FFFFFF;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        h1 { color: #0F4C81; margin-top: 0; }
+        h2 { color: #0F172A; margin-top: 28px; font-size: 1.25rem; }
+        p, li { color: #475569; }
+        .date { font-size: 0.9rem; color: #64748B; margin-bottom: 24px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Privacy Policy</h1>
+        <p class="date">Effective Date: December 16, 2026</p>
+
+        <p>This Privacy Policy applies to the <strong>Receiptly</strong> mobile application (hereby referred to as "Application") created as a Freemium commercial service.</p>
+
+        <h2>1. Offline Data & Receipt Storage</h2>
+        <p>The Application operates on an <strong>offline-first</strong> architecture. All business cashflow records, transaction amounts, receipt photos, and scanned QR data are stored exclusively within your device's internal storage. We do not upload, collect, or view your financial records or receipt images on any external server.</p>
+
+        <h2>2. Camera & Storage Permissions</h2>
+        <p>The Application requests access to your device's <strong>Camera</strong> solely to allow you to capture receipt photos and scan QR codes or barcodes for your personal business records. Camera frames are processed locally on your device.</p>
+
+        <h2>3. Third-Party Services</h2>
+        <p>To support the free version of the Application and process one-time Pro upgrades, the Application integrates trusted Google services that may collect anonymous device identifiers:</p>
+        <ul>
+            <li><strong>Google Play Billing:</strong> Used to securely process one-time in-app purchases.</li>
+            <li><strong>Google AdMob:</strong> Used to display banner advertisements in the free version.</li>
+        </ul>
+
+        <h2>4. Children's Privacy</h2>
+        <p>This Application is intended for general business and personal bookkeeping use and does not knowingly collect personal information from children under the age of 13.</p>
+
+        <h2>5. Contact Us</h2>
+        <p>If you have any questions regarding this Privacy Policy, please contact us at: <strong>kazata.dev@gmail.com</strong></p>
+    </div>
+</body>
+</html>
